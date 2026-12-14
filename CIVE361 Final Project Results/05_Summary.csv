@@ -1,0 +1,27 @@
+,Value
+County projection growth %/yr,1.0767054399140719
+2020 modeled productions,289477.448
+2045 person trips,415611.2004012053
+2045 vehicle trips,371431.76620678767
+Vehicle trips avoided vs DA,44179.43419441761
+Interzonal vehicles,194615.5001884523
+Intrazonal vehicles,176816.26601833536
+Roadway VMT per day,981616.3526581314
+Roadway links loaded,144.0
+Roadway links at or above capacity,74.0
+Max final VC,5.403033286782694
+Initial max VC,6.008475976244308
+Initial loaded links,86.0
+Initial links at or above capacity,74.0
+Initial mean VC,0.7748620073560997
+Final mean VC,0.7793325354242271
+MSA iterations,318.0
+Initial gap,0.4229267772878757
+Final gap,0.0009914957644066177
+Illustrative bus obligation per bus ($),560281.25
+Illustrative 3-bus capital ($),1680843.75
+Illustrative avoided vehicle trips/day,1000.0
+Illustrative avoided VMT/day,5250.0
+Illustrative fuel savings/day ($),1312.5
+Illustrative CO2 avoided/day (metric tonnes),2.1
+Illustrative time savings value/day ($),1250.0
